@@ -1,0 +1,17 @@
+name = "bias"
+version = "0.1.0"
+defaultTargets = ["Bias"]
+
+[[lean_lib]]
+name = "Bias"
+
+
+[[require]]
+name = "mathlib"
+rev = "v4.10.0"
+scope = "leanprover-community"
+
+
+[[require]]
+name = "sampcert"
+git = "https://github.com/leanprover/SampCert.git"
